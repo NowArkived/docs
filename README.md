@@ -3,7 +3,7 @@
 Welcome to Arkive’s documentation hub. Here you’ll find everything from product strategy to engineering decisions.
 
 ## Product
-- [Product Requirements Document (PRD)](https://github.com/arkive/docs/PRD.md)
+- [Product Requirements Document (PRD)](https://github.com/NowArkived/docs/blob/main/PRD.md)
 - [User Stories](product/user-stories.md) *(Coming soon)*
 - [Roadmap](product/roadmap.md) *(Coming soon)*
 
